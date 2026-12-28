@@ -1,0 +1,9 @@
+@model Employee
+@{ ViewData["Title"] = "Delete employee"; }
+
+<p>This permanently removes the record below.</p>
+<partial name="_Summary" />
+<form asp-action="Delete" asp-route-id="@Model.Id" method="post">
+    <button class="btn btn-danger">Delete employee</button>
+    <a asp-action="Index" class="btn btn-link">Cancel</a>
+</form>

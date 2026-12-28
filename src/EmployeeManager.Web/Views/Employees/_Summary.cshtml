@@ -1,0 +1,8 @@
+@model Employee
+<dl class="row narrow">
+    <dt class="col-4">Full name</dt><dd class="col-8">@Model.FullName</dd>
+    <dt class="col-4">Email</dt><dd class="col-8">@Model.Email</dd>
+    <dt class="col-4">Phone</dt><dd class="col-8">@(Model.Phone ?? "Not given")</dd>
+    <dt class="col-4">Department</dt><dd class="col-8">@Model.Department</dd>
+    <dt class="col-4">Joining date</dt><dd class="col-8">@Model.JoiningDate.ToString("dd MMM yyyy")</dd>
+</dl>

@@ -1,0 +1,5 @@
+body { background: #f5f7f8; }
+.topbar { background: #134e4a; padding: .9rem 0; }
+.topbar a { display: block; color: #fff; font-weight: 600; font-size: 1.2rem; text-decoration: none; }
+.btn-primary { --bs-btn-bg: #0f766e; --bs-btn-border-color: #0f766e; --bs-btn-hover-bg: #115e59; --bs-btn-hover-border-color: #115e59; }
+.narrow { max-width: 32rem; }

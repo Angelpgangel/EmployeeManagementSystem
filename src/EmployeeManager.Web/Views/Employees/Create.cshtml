@@ -1,0 +1,9 @@
+@model Employee
+@{ ViewData["Title"] = "Add employee"; }
+
+<form asp-action="Create" method="post" class="narrow">
+
+    <partial name="_Form" />
+    <button class="btn btn-primary">Add employee</button>
+    <a asp-action="Index" class="btn btn-link">Cancel</a>
+</form>

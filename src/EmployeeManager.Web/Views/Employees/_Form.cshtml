@@ -1,0 +1,10 @@
+@model Employee
+<div asp-validation-summary="ModelOnly" class="text-danger"></div>
+@foreach (var field in new[] { "FullName", "Email", "Phone", "Department", "JoiningDate" })
+{
+    <div class="mb-3">
+        <label for="@field" class="form-label">@Html.DisplayName(field)</label>
+        @Html.Editor(field, new { htmlAttributes = new { @class = "form-control" } })
+        @Html.ValidationMessage(field, "", new { @class = "text-danger" })
+    </div>
+}

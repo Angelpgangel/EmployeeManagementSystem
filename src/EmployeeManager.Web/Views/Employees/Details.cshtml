@@ -1,0 +1,6 @@
+@model Employee
+@{ ViewData["Title"] = "Employee details"; }
+
+<partial name="_Summary" />
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-primary">Edit</a>
+<a asp-action="Index" class="btn btn-link">Back to list</a>
